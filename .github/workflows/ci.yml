@@ -19,4 +19,4 @@ jobs:
           cli: latest
       - run: clojure -M:test
       - name: Every namespace loads in babashka
-        run: for n in atlas.store atlas.store.canonical atlas.store.file atlas.store.github atlas.store.protocol; do bb -cp src -e "(require '$n)"; done
+        run: for n in atlas.store atlas.store.canonical atlas.store.file atlas.store.github atlas.store.protocol; do bb -e "(require '$n)"; done
