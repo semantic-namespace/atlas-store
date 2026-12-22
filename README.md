@@ -74,3 +74,5 @@ first (a README via the Contents API).
 
 Ref updates use `force: false`, so a concurrent writer gets a 422 rather than
 silently winning.
+
+`atlas-store` lived in atlas's `store/` until atlas d765b05; this repo keeps its history.

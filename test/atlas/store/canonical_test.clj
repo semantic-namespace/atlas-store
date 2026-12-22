@@ -11,8 +11,8 @@
    #{:fn/beta :atlas/execution-function}
    {:atlas/dev-id :fn/beta :atlas/type :atlas/execution-function
     :execution-function/context [:user/id :user/email]}
-   #{:data/thing :atlas/yorba-data}
-   {:atlas/dev-id :data/thing :atlas/type :atlas/yorba-data}})
+   #{:data/thing :atlas/app-data}
+   {:atlas/dev-id :data/thing :atlas/type :atlas/app-data}})
 
 
 (deftest canonical-output-is-stable-under-reordering

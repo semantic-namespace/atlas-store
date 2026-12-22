@@ -102,7 +102,7 @@
 (def default-volatile-props
   "Props regenerated on every build rather than derived from source.
 
-  yorba-clj's test-case fixtures embed `(java.util.Date.)` and a random uuid, so
+  a private app's test-case fixtures embed `(java.util.Date.)` and a random uuid, so
   two builds of the *same commit* produced different bytes for five entities.
   The effect is disproportionate: every snapshot looks changed, no-op detection
   never fires, and the diff is noise. Excluding them is a workaround -- the real
